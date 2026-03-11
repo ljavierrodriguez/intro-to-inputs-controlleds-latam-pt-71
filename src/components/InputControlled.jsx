@@ -53,14 +53,20 @@ const InputControlled = () => {
 
             <div className='w-50 mx-auto my-3'>
                 <label className="form-label">
-                    <input type="checkbox" name="opcion" id="opcion_show" value={show} checked={show} onChange={(e) => setShow(!e.target.checked)} />
+                    <input
+                        type="checkbox"
+                        name="opcion"
+                        id="opcion_show"
+                        checked={show}
+                        onChange={(e) => setShow(e.target.checked)}
+                    />
                     {show ? "hide" : "show"}
                 </label>
             </div>
 
             <div className='w-50 mx-auto my-3'>
                 <form onSubmit={handleSubmit}>
-                    <input type="text" className="form-control mb-3" id='username' value={datos.username} placeholder='username' onChange={handleChange}  />
+                    <input type="text" className="form-control mb-3" id='username' value={datos.username} placeholder='username' onChange={handleChange} />
                     <input type="password" className="form-control mb-3" id='password' value={datos.password} placeholder='password' onChange={handleChange} />
                     <button className="btn btn-primary w-100">Login</button>
                 </form>
